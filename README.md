@@ -8,7 +8,7 @@ An advanced AI-powered healthcare assistant built using Machine Learning, Python
 
 ### 🌐 Hugging Face Deployment
 
-https://huggingface.co/spaces/YamunaM28/medical-symptom-checker
+https://huggingface.co/spaces/YamunaM28/AI_Medical_Assistant
 
 ---
 
