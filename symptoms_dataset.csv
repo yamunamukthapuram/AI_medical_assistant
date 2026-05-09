@@ -1,0 +1,16 @@
+fever,cough,headache,fatigue,body_pain,vomiting,breathing_issue,chest_pain,sore_throat,dizziness,disease
+1,1,1,1,1,0,0,0,1,0,Flu
+1,1,1,1,1,0,1,0,1,0,COVID-19
+0,0,1,1,0,1,0,0,0,1,Migraine
+1,0,1,1,1,1,0,0,0,1,Dengue
+0,1,0,1,0,0,0,0,1,0,Cold
+1,0,1,1,1,0,0,0,0,0,Malaria
+0,0,1,0,0,1,0,0,0,1,Food Poisoning
+1,1,1,1,0,0,1,1,1,0,Pneumonia
+0,1,0,0,0,0,0,0,1,0,Allergy
+1,1,1,1,1,1,1,1,0,1,Typhoid
+0,0,1,1,0,0,0,0,0,1,Stress
+1,0,0,1,1,1,0,0,0,0,Viral Infection
+0,0,0,1,0,0,1,1,0,1,Heart Disease
+1,1,0,1,0,0,1,0,1,1,Bronchitis
+0,0,1,0,0,0,0,1,0,1,Anxiety
